@@ -1,26 +1,61 @@
 # App
 
-![Home01](https://github.com/mignonneC1997/runninghill-sentence-builder-frontend/blob/main/sentence-builder/src/assets/images/homePage01.png)
+![App](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/app.jpg)
 
 
 # Login Page
 
-![HomeMobile01](https://github.com/mignonneC1997/runninghill-sentence-builder-frontend/blob/main/sentence-builder/src/assets/images/mobileHomePage01.png)
+![login01](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/login01.jpg)
 
 
-![HomeMobile02](https://github.com/mignonneC1997/runninghill-sentence-builder-frontend/blob/main/sentence-builder/src/assets/images/mobileHomePage02.png)
+![login02](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/login02.jpg)
 
 
 # Home Page
 
-![loading](https://github.com/mignonneC1997/runninghill-sentence-builder-frontend/blob/main/sentence-builder/src/assets/images/loadingSpinner.png)
+![home01](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/home.jpg)
 
+![home02](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/menu.jpg)
 
 # Bookings
 
-![addSentence](https://github.com/mignonneC1997/runninghill-sentence-builder-frontend/blob/main/sentence-builder/src/assets/images/addSentence01.png)
+![bookingsSelected](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/bookingsSelected.jpg)
 
+![noBookingSelected](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/noBookingSelected.jpg)
+
+![dayView](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/dayView.jpg)
+
+![weekView](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/weekView.jpg)
+
+
+# Bookings Add
+
+![newBooking](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/newBooking.jpg)
+
+![bookingStatusSelected](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/bookingStatusSelected.jpg)
+
+![bookingTypeSelected](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/bookingTypeSelected.jpg)
+
+![patientsSelected](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/patientsSelected.jpg)
+
+![confirmBooking](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/confirmBooking.jpg)
+
+![booked](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/booked.jpg)
+
+# Bookings Edit/Delete
+
+![update](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/updateBooking.jpg)
+
+![updated](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/updatedBooking.jpg)
+
+![confirmDelete](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/confirmDelete.jpg)
+
+![deleted](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/bookingDeleted.jpg)
 
 # Patients
 
-![buildSentence](https://github.com/mignonneC1997/runninghill-sentence-builder-frontend/blob/main/sentence-builder/src/assets/images/addSentence02.png)
+![patients](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/patients.jpg)
+
+![patientSearch](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/patientSearch.jpg)
+
+![patientProfile](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/patientProfile.jpg)
