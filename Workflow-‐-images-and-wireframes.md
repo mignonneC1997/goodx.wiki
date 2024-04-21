@@ -11,49 +11,38 @@
 
 # Home Page
 
-![home01](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/home.jpg)
+<img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/home.jpg" alt="App" width="400">
 
-![home02](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/menu.jpg)
+<img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/menu.jpg" alt="App" width="400">
 
 # Bookings
 
-![bookingsSelected](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/bookingsSelected.jpg)
-
-![noBookingSelected](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/noBookingSelected.jpg)
-
-![dayView](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/dayView.jpg)
-
-![weekView](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/weekView.jpg)
+<img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/bookingsSelected.jpg" alt="App" width="400">
+<img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/noBookingSelected.jpg" alt="App" width="400">
+<img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/dayView.jpg" alt="App" width="400">
+<img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/weekView.jpg" alt="App" width="400">
 
 
 # Bookings Add
 
-![newBooking](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/newBooking.jpg)
+<img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/newBooking.jpg" alt="App" width="400">
+<img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/bookingStatusSelected.jpg" alt="App" width="400">
+<img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/bookingTypeSelected.jpg" alt="App" width="400">
+<img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/patientsSelected.jpg" alt="App" width="400">
+<img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/confirmBooking.jpg" alt="App" width="400">
+<img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/booked.jpg" alt="App" width="400">
 
-![bookingStatusSelected](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/bookingStatusSelected.jpg)
-
-![bookingTypeSelected](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/bookingTypeSelected.jpg)
-
-![patientsSelected](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/patientsSelected.jpg)
-
-![confirmBooking](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/confirmBooking.jpg)
-
-![booked](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/booked.jpg)
 
 # Bookings Edit/Delete
 
-![update](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/updateBooking.jpg)
-
-![updated](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/updatedBooking.jpg)
-
-![confirmDelete](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/confirmDelete.jpg)
-
-![deleted](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/bookingDeleted.jpg)
+<img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/updateBooking.jpg" alt="App" width="400">
+<img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/updatedBooking.jpg" alt="App" width="400">
+<img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/confirmDelete.jpg" alt="App" width="400">
+<img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/bookingDeleted.jpg" alt="App" width="400">
 
 # Patients
 
-![patients](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/patients.jpg)
+<img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/patients.jpg" alt="App" width="400">
+<img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/patientSearch.jpg" alt="App" width="400">
+<img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/patientProfile.jpg" alt="App" width="400">
 
-![patientSearch](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/patientSearch.jpg)
-
-![patientProfile](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/patientProfile.jpg)
