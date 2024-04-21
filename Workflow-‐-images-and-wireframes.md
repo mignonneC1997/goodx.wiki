@@ -24,9 +24,9 @@
 # Bookings Add
 
 <img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/newBooking.jpg" alt="App" width="400">
-<img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/bookingStatusSelected.jpg" alt="App" width="400">
-<img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/bookingTypeSelected.jpg" alt="App" width="400">
-<img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/patientsSelected.jpg" alt="App" width="400">
+<img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/bookingStatusSelect.jpg" alt="App" width="400">
+<img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/bookingTypeSelect.jpg" alt="App" width="400">
+<img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/patientsSelect.jpg" alt="App" width="400">
 <img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/confirmBooking.jpg" alt="App" width="400">
 <img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/booked.jpg" alt="App" width="400">
 
