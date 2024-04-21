@@ -45,3 +45,7 @@
 <img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/patientSearch.jpg" alt="App" width="400">
 <img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/patientProfile.jpg" alt="App" width="400">
 
+
+# App FLOW
+
+ ![App](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/appflo2.png)
