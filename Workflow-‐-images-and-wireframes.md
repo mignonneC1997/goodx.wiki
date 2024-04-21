@@ -1,13 +1,12 @@
 # App
 
-<img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/app.jpg" alt="App" width="200">
+<img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/app.jpg" alt="App" width="400">
 
 # Login Page
 
-![login01](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/login01.jpg)
+<img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/login01.jpg" alt="App" width="400">
 
-
-![login02](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/login02.jpg)
+<img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/login02.jpg" alt="App" width="400">
 
 
 # Home Page
