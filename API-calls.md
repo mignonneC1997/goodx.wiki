@@ -1,6 +1,6 @@
 # GoodX API calls!
 
-In this section I use proxy setup bypass to bypass CORS and HttpInterceptor to add Bearer Authorization
+In this section I use proxy setup to bypass CORS and HttpInterceptor to add Bearer Authorization
 
 #### URL and proxy setup:
 
