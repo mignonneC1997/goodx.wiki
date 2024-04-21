@@ -36,7 +36,8 @@
 <img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/updateBooking.jpg" alt="App" width="400">
 <img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/updatedBooking.jpg" alt="App" width="400">
 <img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/confirmDelete.jpg" alt="App" width="400">
-<img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/bookingDeleted.jpg" alt="App" width="400">
+<img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/bookingDeleted.jpeg" alt="App" width="400">
+
 
 # Patients
 
