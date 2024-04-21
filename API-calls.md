@@ -5,11 +5,18 @@ In this section I use proxy setup to bypass CORS and HttpInterceptor to add Bear
 #### URL and proxy setup:
 
 ### URL:
-* environment = {
+* DEV environment:
   production: false,
   urlWeb: '/api/',
   urlNative: 'https://dev_interview.qagoodx.co.za/api/'
-};
+* STAGING environment:
+  production: false,
+  urlWeb: '/api/',
+  urlNative: 'https://dev_interview.qagoodx.co.za/api/'
+* PRODUCTION environment:
+  production: true,
+  urlWeb: '/api/',
+  urlNative: 'https://dev_interview.qagoodx.co.za/api/'
 
 ### PROXY:
 
