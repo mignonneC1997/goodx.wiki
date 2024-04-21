@@ -1,37 +1,40 @@
-# Welcome to the GoodX booking system wiki!
+# Home Page - web version
+
+![Home01](https://github.com/mignonneC1997/runninghill-sentence-builder-frontend/blob/main/sentence-builder/src/assets/images/homePage01.png)
 
 
-### Instructions:
+![Home02](https://github.com/mignonneC1997/runninghill-sentence-builder-frontend/blob/main/sentence-builder/src/assets/images/homePage02.png)
 
-#### Write a frontend application for the following:
-*  Make a mobile application that allows you to make bookings
-
-
-#### Tasks:
-* Display bookings for the selected entity, for a given date.
-– There doesn’t have to be an implemented date picker. You can choose to show
-bookings for the current day.
-* Create a new booking.
-– Allow the user to select a patient from the existing patient list.
-– Allow the user to select the time and duration for the booking.
-– Allow the user to set a text reason for the booking.
-* Update an existing booking.
-– Allow the user to set a different time and duration for the booking.
-– Allow the user to set a different reason for the booking.
-* Delete a booking.
-– Prompt the user for confirmation.
-
-#### Programming languages used:
-
-* HTML
-* CSS
-* TypeScript
+![Home02](https://github.com/mignonneC1997/runninghill-sentence-builder-frontend/blob/main/sentence-builder/src/assets/images/scroller.png)
 
 
-#### Ports
+# Home Page - mobile version
 
-*   apiUrl: 'https://dev_interview.qagoodx.co.za/api',
-*   dev testing url: 'https://dev_interview.qagoodx.co.za/',
-
+![HomeMobile01](https://github.com/mignonneC1997/runninghill-sentence-builder-frontend/blob/main/sentence-builder/src/assets/images/mobileHomePage01.png)
 
 
+![HomeMobile02](https://github.com/mignonneC1997/runninghill-sentence-builder-frontend/blob/main/sentence-builder/src/assets/images/mobileHomePage02.png)
+
+
+# Home Page - loading data
+
+![loading](https://github.com/mignonneC1997/runninghill-sentence-builder-frontend/blob/main/sentence-builder/src/assets/images/loadingSpinner.png)
+
+
+# Home Page - add sentence
+
+![addSentence](https://github.com/mignonneC1997/runninghill-sentence-builder-frontend/blob/main/sentence-builder/src/assets/images/addSentence01.png)
+
+
+# Home Page - build sentence preview
+
+![buildSentence](https://github.com/mignonneC1997/runninghill-sentence-builder-frontend/blob/main/sentence-builder/src/assets/images/addSentence02.png)
+
+# Home Page - save sentence - success
+
+![success](https://github.com/mignonneC1997/runninghill-sentence-builder-frontend/blob/main/sentence-builder/src/assets/images/success.png)
+
+
+# Home Page - save sentence - error
+
+![error](https://github.com/mignonneC1997/runninghill-sentence-builder-frontend/blob/main/sentence-builder/src/assets/images/error.png)
