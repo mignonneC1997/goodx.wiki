@@ -1,7 +1,6 @@
 # App
 
-![App](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/app.jpg)
-
+<img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/app.jpg" alt="App" width="100">
 
 # Login Page
 
