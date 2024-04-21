@@ -6,7 +6,7 @@
 
 <img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/login01.jpg" alt="App" width="400">
 <img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/login02.jpg" alt="App" width="400">
-
+<img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/loading.jpeg" alt="App" width="400">
 
 # Home Page
 
