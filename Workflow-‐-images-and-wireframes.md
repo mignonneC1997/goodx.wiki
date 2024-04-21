@@ -48,4 +48,4 @@
 
 # App FLOW
 
- ![App](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/appflo2.png)
+ ![App](https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/appflow.png)
