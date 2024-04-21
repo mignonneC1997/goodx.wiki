@@ -4,16 +4,16 @@ In this section I use proxy setup bypass to bypass CORS and HttpInterceptor to a
 
 #### URL and proxy setup:
 
-* URL
-environment = {
+### URL:
+* environment = {
   production: false,
   urlWeb: '/api/',
   urlNative: 'https://dev_interview.qagoodx.co.za/api/'
 };
 
-* PROXY
+### PROXY:
 
-"/api": {
+* "/api": {
     "target": "https://dev_interview.qagoodx.co.za",
     "secure": false,
     "changeOrigin": true,
