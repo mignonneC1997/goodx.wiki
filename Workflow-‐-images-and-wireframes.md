@@ -16,7 +16,7 @@
 # Bookings
 
 <img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/bookingsSelected.jpg" alt="App" width="400">
-<img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/noBookingSelected.jpg" alt="App" width="400">
+<img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/noBookingsSelected.jpg" alt="App" width="400">
 <img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/dayView.jpg" alt="App" width="400">
 <img src="https://github.com/mignonneC1997/goodx/blob/main/WEB/goodx/src/assets/images/weekView.jpg" alt="App" width="400">
 
